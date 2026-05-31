@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://globalrecipeplatform.com/sitemap.xml
+
+# Crawl-delay and Request-rate (optional)
+Crawl-delay: 1
+Request-rate: 30/1m
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /account/
+Disallow: /auth/
